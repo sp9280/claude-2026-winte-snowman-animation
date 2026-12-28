@@ -1,0 +1,209 @@
+﻿<!DOCTYPE html>
+<html lang="en-GB" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Winter &amp; New Year Preview | RKMVMFamily</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --sidebar-width: 260px;
+      --cream: #fffbf5;
+      --peach: #fef3e6;
+      --card-bg: #ffffff;
+      --text-primary: #1f2937;
+      --text-secondary: #64748b;
+      --border-color: #e2e8f0;
+      --maroon: #8c4d4d;
+    }
+    html[data-theme="dark"] {
+      --card-bg: #1e293b;
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --border-color: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', system-ui, sans-serif;
+      color: var(--text-primary);
+      background: var(--cream);
+      display: flex;
+      min-height: 100vh;
+    }
+    html[data-theme="dark"] body {
+      background: linear-gradient(165deg, #0f172a 0%, #020617 100%);
+    }
+    .sidebar {
+      width: var(--sidebar-width);
+      flex-shrink: 0;
+      background: var(--card-bg);
+      border-right: 1px solid var(--border-color);
+      padding: 20px;
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 1100;
+    }
+    .sidebar h2 { margin: 0 0 6px; font-size: 1.05rem; color: #f97316; }
+    .sidebar p { margin: 0 0 18px; font-size: 0.8rem; color: var(--text-secondary); }
+    .nav-pill {
+      display: block;
+      padding: 10px 12px;
+      border-radius: 10px;
+      margin-bottom: 6px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+    .nav-pill.active {
+      background: rgba(249, 115, 22, 0.14);
+      color: #f97316;
+      font-weight: 600;
+    }
+    .main-wrap {
+      margin-left: var(--sidebar-width);
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .dashboard-premium {
+      position: relative;
+      flex: 1;
+      background: linear-gradient(180deg, var(--cream) 0%, var(--peach) 50%, #fff9f0 100%);
+      overflow-x: hidden;
+    }
+    html[data-theme="dark"] .dashboard-premium {
+      background: linear-gradient(165deg, #0f172a 0%, #020617 100%);
+    }
+    .dashboard-hero {
+      position: relative;
+      z-index: 1;
+      background: linear-gradient(135deg, #8c4d4d 0%, #6b2c2c 50%, #4a2020 100%);
+      color: #fff;
+      padding: 36px 32px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    html[data-theme="dark"] .dashboard-hero {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 50%, #020617 100%);
+    }
+    .hero-meta h1 { margin: 0 0 6px; font-size: 1.8rem; }
+    .hero-meta p { margin: 0; opacity: 0.88; font-size: 0.92rem; }
+    .preview-controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .preview-btn {
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .dashboard-main {
+      position: relative;
+      z-index: 2;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 24px 60px;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+    .dash-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+    }
+    .dash-card h3 { margin: 0 0 6px; font-size: 1rem; }
+    .dash-card p { margin: 0; font-size: 0.85rem; color: var(--text-secondary); }
+    footer.app-footer {
+      text-align: center;
+      padding: 18px 24px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      border-top: 1px solid var(--border-color);
+    }
+    @media (max-width: 992px) {
+      .sidebar { display: none; }
+      .main-wrap { margin-left: 0; }
+    }
+  </style>
+</head>
+<body class="dashboard-mode">
+  <aside class="sidebar">
+    <h2>RKMVMFamily</h2>
+    <p>Dashboard Preview</p>
+    <a class="nav-pill active" href="#">Dashboard</a>
+    <a class="nav-pill" href="#">Leave Requests</a>
+    <a class="nav-pill" href="#">Meal Counts</a>
+    <a class="nav-pill" href="#">Notices</a>
+  </aside>
+
+  <div class="main-wrap">
+    <div class="dashboard-premium">
+      <section class="dashboard-hero">
+        <div class="hero-meta">
+          <h1>Welcome to Dashboard</h1>
+          <p>15s Happy New Year banner &amp; fireworks + ongoing snowfall collected in the footer</p>
+        </div>
+        <div class="preview-controls">
+          <button class="preview-btn" id="toggleThemeBtn" type="button">Switch Light / Dark</button>
+          <button class="preview-btn" onclick="location.reload()" type="button">Reload Animation</button>
+        </div>
+      </section>
+
+      <main class="dashboard-main">
+        <div class="card-grid">
+          <div class="dash-card">
+            <h3>15-Second Banner</h3>
+            <p>Happy New Year 2027 cursive banner &amp; fireworks play for 15s on every reload (Jan 1–15, 2027).</p>
+          </div>
+          <div class="dash-card">
+            <h3>Continuous Snowfall</h3>
+            <p>Snow continues falling after 15 seconds behind the dashboard cards in both Light and Dark mode.</p>
+          </div>
+          <div class="dash-card">
+            <h3>Interactive Bottom Snow</h3>
+            <p>Drag along the snow drift at the bottom edge of the screen to roll snowballs and stack them into snowmen.</p>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <footer class="app-footer">
+      <span>&copy; 2027 Ramakrishna Mission Vidyamandira. All Rights Reserved.</span>
+    </footer>
+  </div>
+
+  <script>
+    window.WINTER_BG_CONFIG = {
+      animate: true,
+      showNewYear: true,
+      newYearText: 'Happy New Year 2027',
+      preview: true
+    };
+    document.getElementById('toggleThemeBtn').addEventListener('click', function () {
+      const html = document.documentElement;
+      html.setAttribute('data-theme', html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+  </script>
+  <script src="claude-winter-snowman.js" defer></script>
+</body>
+</html>
+
